@@ -1,4 +1,8 @@
-# Resize a video and convert it from MP4 to GIF
+# Resize and convert to GIF
+
+Resize a video and convert it from MP4 to GIF:
+
+```python
 # Reference: http://zulko.github.io/blog/2014/01/23/making-animated-gifs-from-video-files-with-python/
 
 from moviepy.editor import *
@@ -17,7 +21,11 @@ output_file_name = clip_name + output_file_extension
 
 clip = (VideoFileClip(input_file_name).resize(resize_factor))
 clip.write_gif(output_file_name)
+```
 
-# Finally, optimize the GIF size by running the following in a command-line:
-# gifsicle -i movie0000.gif -O3 -o movie0000-opt.gif
+Finally, optimize the GIF size by running the following in a command-line:
+```bash
 # Reference: https://superuser.com/a/1107201
+
+gifsicle -i movie0000.gif -O3 -o movie0000-opt.gif
+```
