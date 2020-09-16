@@ -5,3 +5,6 @@ Expression Transfer:
 -   Brune Poirson ([wikipedia](https://fr.wikipedia.org/wiki/Brune_Poirson))
     - [no tiled](Expression_Transfer-No_Tiled-Poirson)
     - [tiled](Expression_Transfer-Tiled-Poirson)
+-   Jean-Michel Blanquer ([wikipedia](https://fr.wikipedia.org/wiki/Jean-Michel_Blanquer))
+    - [no tiled](Expression_Transfer-No_Tiled-Blanquer)
+    - [tiled](Expression_Transfer-Tiled-Blanquer)
